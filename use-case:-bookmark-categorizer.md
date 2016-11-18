@@ -1,5 +1,3 @@
-an OPSN use case:
-
 A bookmark collector and categorizer, in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one.
 
 There would be some simple way to post a bookmark and add notes, and to insert it in one or more places in a personal tree of categories, but also to revise that tree and try to overlay it usefully with other people's trees.
