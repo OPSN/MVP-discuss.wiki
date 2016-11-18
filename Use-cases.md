@@ -4,6 +4,6 @@ Especially, simple ones we might try to support in a Minimum Viable Product.
 
 XXX add the ones now listed in issue #4 (each in its own wiki page)
 
-- a nice [bookmark collector and categorizer](use case: bookmark categorizer), in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one
+- a nice [bookmark collector and categorizer](use case%3A bookmark categorizer), in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one
 
-XXX wiki syntax bug: link above
+- [personal wikipedia](use case%3A personal wikipedia)
