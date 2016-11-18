@@ -2,6 +2,6 @@
 
 Especially, simple ones we might try to support in a Minimum Viable Product.
 
-XXX add the ones now listed in issue #4
+XXX add the ones now listed in issue #4 (each in its own wiki page)
 
-also a nice bookmark collector and categorizer
+- a nice [bookmark collector and categorizer](bookmark categorizer), in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one
