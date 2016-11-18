@@ -1,1 +1,1 @@
-TBD
+supporting overlays and merges whenever people care to make them work; reporting factional views of topics when they don't
