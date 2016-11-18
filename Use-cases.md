@@ -2,7 +2,7 @@
 
 Especially, simple ones we might try to support in a Minimum Viable Product.
 
-- a nice [bookmark collector and categorizer](use case%3A bookmark categorizer), in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one
+- a [bookmark collector and categorizer](use case%3A bookmark categorizer), in which a few people can try to agree on how to categorize the purpose or importance of some bookmarks, forking categorization schemes when they can't keep a common one
 
 - [personal wikipedia](use case%3A personal wikipedia) -- but supporting overlays and merges whenever people care to make them work; reporting factional views of topics when they don't
 
